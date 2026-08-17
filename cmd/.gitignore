@@ -1,0 +1,8 @@
+# Binary
+*.exe
+
+# Environment
+.env
+
+# Go
+vendor/
